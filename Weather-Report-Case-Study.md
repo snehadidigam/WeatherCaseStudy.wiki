@@ -1,5 +1,4 @@
-# Weather Report Case Study
-
+Weather Report Case Study
 ***
 
 I have used PHP, HTML, CSS, Javascript technologies in this Case Study. 
